@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #24332d;
+  background-color: #fbfaf6;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7e1;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2f5d50;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #3a4a43;
+  margin-left: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.btn-nav {
+  background-color: #2f5d50;
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #eef4f0 0%, #f9f6ee 100%);
+  padding: 72px 0;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #dcebe3;
+  color: #264d42;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  color: #1e3d34;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  line-height: 1.3;
+}
+
+.hero p {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  color: #4b5d55;
+  font-size: 1.05rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Tombol */
+.btn-primary, .btn-secondary, .btn-outline, .btn-wa {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #2f5d50;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #23473d;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #2f5d50;
+  border: 1px solid #cbd8d1;
+}
+
+.btn-outline {
+  border: 1px solid #2f5d50;
+  color: #2f5d50;
+  margin-top: 16px;
+}
+
+.full-btn {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* Section Umum */
+.section {
+  padding: 64px 0;
+}
+
+.bg-soft {
+  background-color: #f3f6f2;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.75rem;
+  color: #1e3d34;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #5a6c64;
+  margin-bottom: 40px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e3e8e2;
+  border-radius: 12px;
+  padding: 26px;
+}
+
+.card h3 {
+  color: #23473d;
+  margin-bottom: 10px;
+}
+
+.highlight-card {
+  border: 2px solid #2f5d50;
+}
+
+.tag-jalur {
+  display: inline-block;
+  background-color: #e9ece8;
+  color: #364740;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.tag-online {
+  background-color: #dcebe3;
+  color: #23473d;
+}
+
+.step-list {
+  padding-left: 20px;
+  color: #394a43;
+}
+
+.step-list li {
+  margin-bottom: 10px;
+}
+
+.rek-box {
+  background-color: #f8f6ef;
+  border-left: 4px solid #2f5d50;
+  padding: 10px 14px;
+  margin-top: 8px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #1e3d34;
+  color: #e7efe9;
+  padding-top: 48px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  padding-bottom: 36px;
+}
+
+.footer h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.btn-wa {
+  background-color: #25d366;
+  color: #11291b;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #2f564a;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 0.85rem;
+  color: #b7c9bf;
+}
+
+/* Responsif Layar HP */
+@media (max-width: 640px) {
+  .nav-links a:not(.btn-nav) {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+}
